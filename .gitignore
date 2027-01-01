@@ -218,3 +218,6 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# EradicateSpam local settings (holds your email address)
+eradicatespam.json
